@@ -1,0 +1,6 @@
+- [x] Repair existing preview/type errors, including the enquiry submission insert.
+- [x] Add independent routes and page-specific metadata for Home, About, Academics, Programs, Gallery, News, and Contact.
+- [x] Connect header, footer, and homepage preview links to their matching pages.
+- [x] Verify routes, nested URL refresh, navigation, gallery controls, forms, and mobile layouts.
+- [x] Remove the seven page-link buttons from the homepage hero.
+- [x] Improve cross-device layout and usability for Android/iOS phones, tablets, laptops, and desktop; verify all seven pages at representative widths.

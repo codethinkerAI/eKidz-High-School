@@ -1,0 +1,8 @@
+{
+  "name": "eKIDZ High School",
+  "description": "eKIDZ High School in Falaknuma, Hyderabad — inspiring young minds from Nursery to Grade 10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
